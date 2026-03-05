@@ -18,6 +18,11 @@
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     },
+    "./react": {
+      "import": "./dist/react/react.js",
+      "types": "./dist/react/react.d.ts",
+      "default": "./dist/react/react.js"
+    },
     "./dist/style.css": "./dist/style.css"
   },
   "scripts": {
